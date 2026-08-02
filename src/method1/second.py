@@ -6,7 +6,7 @@ from sklearn.metrics.pairwise import cosine_similarity
 
 
 # reading CSV file
-df = pd.read_csv("imdb_top_1000.csv")
+df = pd.read_csv("../../data/imdb_top_1000.csv")
 
 df = df[['Series_Title','Genre','Director','Star1','Star2','Star3','Star4']]
 
